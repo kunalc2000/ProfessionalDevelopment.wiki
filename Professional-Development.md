@@ -1,4 +1,5 @@
 **Training**
+* Scrum fundamentals (Agile Straem)
 * Building senior leadership and executive level skills, 2023
 * Building foundational leadership skills, 2022
 * Architecting on AWS – May 2019
